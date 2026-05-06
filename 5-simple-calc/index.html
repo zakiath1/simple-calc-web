@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Simple calc</title>
+</head>
+<body>
+  <div class="container">
+    <div class="screen"></div>
+    <main>
+      <button class="num">7</button>
+      <button class="num">8</button>
+      <button class="num">9</button>
+      <button class="num">/</button>
+      <button class="num">4</button>
+      <button class="num">5</button>
+      <button class="num">6</button>
+      <button class="num">*</button>
+      <button class="num">1</button>
+      <button class="num">2</button>
+      <button class="num">3</button>
+      <button class="num">-</button>
+      <button class="num">0</button>
+      <button class="num">.</button>
+      <button id="backspace">
+        <svg 
+          xmlns="http://www.w3.org/2000/svg" 
+          viewBox="0 0 24 24" 
+          width="1em" 
+          height="1em" 
+          fill="none" 
+          stroke="currentColor" 
+          stroke-width="2" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"
+        >
+          <path d="M21 4H8L3 12l5 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/>
+          <line x1="10" y1="9" x2="16" y2="15"/>
+          <line x1="16" y1="9" x2="10" y2="15"/>
+        </svg>
+      </button>
+      <button id="equal" class="num">=</button>
+      
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
